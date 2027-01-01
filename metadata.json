@@ -1,0 +1,6 @@
+{
+  "name": "LentikKita",
+  "description": "Platform produksi bulu mata private label berbasis jaringan pengrajin rumahan di Purbalingga, Jawa Tengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
